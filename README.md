@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=200&section=header&text=Tapple67&fontSize=60&fontAlignY=35&animation=fadeIn" alt="banner" />
+</p>
+
 ## Hi there 👋
 
 <!--
@@ -14,3 +18,16 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
+
+### 🛠 Tech Stack
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=java,spring,js,react,html,css,python,git,github" alt="tech stack" />
+</p>
+
+### 📊 GitHub Stats
+
+<p align="left">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Tapple67&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub stats" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Tapple67&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" />
+</p>
