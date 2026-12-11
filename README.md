@@ -39,8 +39,12 @@
 ## 📊 GitHub 통계
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Tapple67&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Tapple67&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Tapple67&theme=tokyonight" alt="GitHub stats" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Tapple67&theme=tokyonight" alt="Most commit language" />
+</p>
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Tapple67&theme=tokyonight" alt="Repos per language" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=Tapple67&theme=tokyonight&utcOffset=9" alt="Productive time" />
 </p>
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=Tapple67&theme=tokyonight&hide_border=true" alt="GitHub streak" />
@@ -49,13 +53,13 @@
 <!-- 6. pinned -->
 ## 📌 Pinned
 
-<p align="center">
-  <a href="https://github.com/Tapple67/OnReLearn_back"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Tapple67&repo=OnReLearn_back&theme=tokyonight&hide_border=true" /></a>
-  <a href="https://github.com/Tapple67/OnReLearn_front"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Tapple67&repo=OnReLearn_front&theme=tokyonight&hide_border=true" /></a>
-  <a href="https://github.com/kimdoodoo12/social-auction-platform"><img src="https://github-readme-stats.vercel.app/api/pin/?username=kimdoodoo12&repo=social-auction-platform&theme=tokyonight&hide_border=true" /></a>
-  <a href="https://github.com/Tapple67/PROOF_back"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Tapple67&repo=PROOF_back&theme=tokyonight&hide_border=true" /></a>
-  <a href="https://github.com/Tapple67/PROOF_front"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Tapple67&repo=PROOF_front&theme=tokyonight&hide_border=true" /></a>
-</p>
+| 저장소 | 주 언어 | 최근 커밋 |
+| :--- | :---: | :---: |
+| [OnReLearn_back](https://github.com/Tapple67/OnReLearn_back) | <img src="https://img.shields.io/github/languages/top/Tapple67/OnReLearn_back?style=flat-square"/> | <img src="https://img.shields.io/github/last-commit/Tapple67/OnReLearn_back?style=flat-square"/> |
+| [OnReLearn_front](https://github.com/Tapple67/OnReLearn_front) | <img src="https://img.shields.io/github/languages/top/Tapple67/OnReLearn_front?style=flat-square"/> | <img src="https://img.shields.io/github/last-commit/Tapple67/OnReLearn_front?style=flat-square"/> |
+| [social-auction-platform](https://github.com/kimdoodoo12/social-auction-platform) | <img src="https://img.shields.io/github/languages/top/kimdoodoo12/social-auction-platform?style=flat-square"/> | <img src="https://img.shields.io/github/last-commit/kimdoodoo12/social-auction-platform?style=flat-square"/> |
+| [PROOF_back](https://github.com/Tapple67/PROOF_back) | <img src="https://img.shields.io/github/languages/top/Tapple67/PROOF_back?style=flat-square"/> | <img src="https://img.shields.io/github/last-commit/Tapple67/PROOF_back?style=flat-square"/> |
+| [PROOF_front](https://github.com/Tapple67/PROOF_front) | <img src="https://img.shields.io/github/languages/top/Tapple67/PROOF_front?style=flat-square"/> | <img src="https://img.shields.io/github/last-commit/Tapple67/PROOF_front?style=flat-square"/> |
 
 <!-- 7. 잔디 -->
 ## 🌱 잔디
