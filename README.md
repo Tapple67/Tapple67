@@ -25,9 +25,9 @@
 
 | 프로젝트 | 소개 <img width="2000" height="0"> | 저장소 |
 | :---: | :--- | :--- |
-| **OnReLearn** | 한 줄 소개를 적어 주세요 | [Backend](https://github.com/Tapple67/OnReLearn_back) · [Frontend](https://github.com/Tapple67/OnReLearn_front) |
+| **OnReLearn** | 강의 PDF를 올리고 쪽마다 메모를 남기면, 그 메모를 반영한 요약과 퀴즈를 만들어 주는 학습 플랫 | [Backend](https://github.com/Tapple67/OnReLearn_back) · [Frontend](https://github.com/Tapple67/OnReLearn_front) |
 | **이음옥션** | 사회적 가치 상품 경매 플랫폼 (Spring Boot · JPA · MySQL · Redis · SSE · React) | [social-auction-platform](https://github.com/kimdoodoo12/social-auction-platform) |
-| **PROOF** | 한 줄 소개를 적어 주세요 | [Backend](https://github.com/Tapple67/PROOF_back) · [Frontend](https://github.com/Tapple67/PROOF_front) |
+| **PROOF** | 내 자료로 맞춤 공고 찾기 플랫폼 | [Backend](https://github.com/Tapple67/PROOF_back) · [Frontend](https://github.com/Tapple67/PROOF_front) |
 
 <!-- 4. 공부 내용 -->
 ## 📚 공부 내용
