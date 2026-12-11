@@ -1,6 +1,6 @@
 <!-- 1. 배너 -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=200&section=header&text=Tapple67&fontSize=60&fontAlignY=35&animation=fadeIn" alt="banner" />
+  <img src="./assets/banner.svg" width="100%" alt="Jun banner" />
 </p>
 
 <p align="center">

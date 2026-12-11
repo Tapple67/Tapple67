@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="260" viewBox="0 0 1000 260" role="img" aria-label="Jun banner">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#1e2a4a"/>
+      <stop offset="1" stop-color="#3b2a5c"/>
+    </linearGradient>
+    <style>
+      .float1 { animation: f 4s ease-in-out infinite; }
+      .float2 { animation: f 4s ease-in-out infinite 1s; }
+      .float3 { animation: f 4s ease-in-out infinite 2s; }
+      .float4 { animation: f 4s ease-in-out infinite 3s; }
+      @keyframes f { 0%,100% { transform: translateY(0); } 50% { transform: translateY(-6px); } }
+      .title { font: 800 72px 'Segoe UI', Ubuntu, 'Helvetica Neue', sans-serif; fill: #ffffff; }
+      .sub { font: 500 20px 'Segoe UI', Ubuntu, 'Helvetica Neue', sans-serif; fill: #c7d2fe; letter-spacing: 1px; }
+      .tag { font: 600 13px 'Segoe UI', Ubuntu, sans-serif; fill: #e0e7ff; }
+    </style>
+  </defs>
+
+  <rect width="1000" height="260" rx="24" fill="url(#bg)"/>
+  <!-- background dots -->
+  <g fill="#ffffff" opacity="0.12">
+    <circle cx="90" cy="40" r="3"/><circle cx="300" cy="220" r="2"/><circle cx="420" cy="30" r="2"/>
+    <circle cx="610" cy="225" r="3"/><circle cx="720" cy="35" r="2"/><circle cx="930" cy="215" r="3"/>
+    <circle cx="500" cy="235" r="2"/><circle cx="40" cy="200" r="2"/>
+  </g>
+
+  <!-- center text -->
+  <text x="500" y="128" text-anchor="middle" class="title">Jun</text>
+  <text x="500" y="168" text-anchor="middle" class="sub">Backend Developer · Tapple67</text>
+  <text x="500" y="200" text-anchor="middle" class="tag">code  ·  coffee  ·  workout  ·  photo</text>
+
+  <!-- laptop -->
+  <g class="float1"><g transform="translate(70,80)">
+    <rect x="10" y="0" width="120" height="78" rx="8" fill="#0f172a" stroke="#94a3b8" stroke-width="4"/>
+    <rect x="20" y="10" width="100" height="58" rx="3" fill="#1e293b"/>
+    <path d="M38 30 l-10 9 10 9 M102 30 l10 9 -10 9 M78 26 l-14 26" stroke="#7dd3fc" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M0 82 h140 l-8 12 h-124 z" fill="#94a3b8"/>
+  </g></g>
+
+  <!-- coffee -->
+  <g class="float2"><g transform="translate(235,135)">
+    <path d="M14 -18 q6 -8 0 -16 M30 -18 q6 -8 0 -16 M46 -18 q6 -8 0 -16" stroke="#e2e8f0" stroke-width="3" fill="none" stroke-linecap="round" opacity="0.7"/>
+    <path d="M0 0 h60 l-6 56 a8 8 0 0 1 -8 7 h-32 a8 8 0 0 1 -8 -7 z" fill="#f5e6d3"/>
+    <rect x="-2" y="-6" width="64" height="10" rx="4" fill="#a16207"/>
+    <path d="M58 14 h8 a12 12 0 0 1 0 24 h-10" stroke="#f5e6d3" stroke-width="6" fill="none"/>
+    <rect x="8" y="22" width="44" height="14" rx="3" fill="#a16207" opacity="0.8"/>
+  </g></g>
+
+  <!-- dumbbell -->
+  <g class="float3"><g transform="translate(695,185) rotate(-15) scale(0.85)">
+    <rect x="0" y="-22" width="16" height="44" rx="4" fill="#f87171"/>
+    <rect x="16" y="-30" width="14" height="60" rx="4" fill="#ef4444"/>
+    <rect x="30" y="-5" width="70" height="10" rx="4" fill="#cbd5e1"/>
+    <rect x="100" y="-30" width="14" height="60" rx="4" fill="#ef4444"/>
+    <rect x="114" y="-22" width="16" height="44" rx="4" fill="#f87171"/>
+  </g></g>
+
+  <!-- camera -->
+  <g class="float4"><g transform="translate(830,70)">
+    <rect x="30" y="0" width="36" height="16" rx="4" fill="#475569"/>
+    <rect x="0" y="12" width="120" height="80" rx="12" fill="#e2e8f0"/>
+    <rect x="0" y="30" width="120" height="44" fill="#334155"/>
+    <circle cx="60" cy="52" r="30" fill="#0f172a" stroke="#e2e8f0" stroke-width="5"/>
+    <circle cx="60" cy="52" r="17" fill="#1e3a8a"/>
+    <circle cx="53" cy="45" r="5" fill="#93c5fd" opacity="0.9"/>
+    <rect x="96" y="18" width="14" height="8" rx="2" fill="#fbbf24"/>
+  </g></g>
+</svg>
