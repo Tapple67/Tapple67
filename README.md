@@ -54,14 +54,3 @@
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=Tapple67&theme=tokyonight&hide_border=true" alt="GitHub streak" />
 </p>
-
-<!-- 6. pinned -->
-## 📌 Pinned
-
-| 저장소 <img width="1200" height="0"> | 주 언어 <img width="350" height="0"> | 최근 커밋 <img width="450" height="0"> |
-| :--- | :---: | :---: |
-| [OnReLearn_back](https://github.com/Tapple67/OnReLearn_back) | <img src="https://img.shields.io/github/languages/top/Tapple67/OnReLearn_back?style=flat-square"/> | <img src="https://img.shields.io/github/last-commit/Tapple67/OnReLearn_back?style=flat-square"/> |
-| [OnReLearn_front](https://github.com/Tapple67/OnReLearn_front) | <img src="https://img.shields.io/github/languages/top/Tapple67/OnReLearn_front?style=flat-square"/> | <img src="https://img.shields.io/github/last-commit/Tapple67/OnReLearn_front?style=flat-square"/> |
-| [social-auction-platform](https://github.com/kimdoodoo12/social-auction-platform) | <img src="https://img.shields.io/github/languages/top/kimdoodoo12/social-auction-platform?style=flat-square"/> | <img src="https://img.shields.io/github/last-commit/kimdoodoo12/social-auction-platform?style=flat-square"/> |
-| [PROOF_back](https://github.com/Tapple67/PROOF_back) | <img src="https://img.shields.io/github/languages/top/Tapple67/PROOF_back?style=flat-square"/> | <img src="https://img.shields.io/github/last-commit/Tapple67/PROOF_back?style=flat-square"/> |
-| [PROOF_front](https://github.com/Tapple67/PROOF_front) | <img src="https://img.shields.io/github/languages/top/Tapple67/PROOF_front?style=flat-square"/> | <img src="https://img.shields.io/github/last-commit/Tapple67/PROOF_front?style=flat-square"/> |
