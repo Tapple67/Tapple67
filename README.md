@@ -23,11 +23,59 @@
 <!-- 3. 프로젝트 -->
 ## 🚀 프로젝트
 
-| 프로젝트 | 소개 <img width="2000" height="0"> | 저장소 |
-| :---: | :--- | :--- |
-| **OnReLearn** | 한 줄 소개를 적어 주세요 | [Backend](https://github.com/Tapple67/OnReLearn_back) · [Frontend](https://github.com/Tapple67/OnReLearn_front) |
-| **이음옥션** | 사회적 가치 상품 경매 플랫폼 (Spring Boot · JPA · MySQL · Redis · SSE · React) | [social-auction-platform](https://github.com/kimdoodoo12/social-auction-platform) |
-| **PROOF** | 한 줄 소개를 적어 주세요 | [Backend](https://github.com/Tapple67/PROOF_back) · [Frontend](https://github.com/Tapple67/PROOF_front) |
+### 📖 On Re:Learn
+> 강의 PDF에 쪽마다 메모를 남기면, 그 메모를 반영해 AI가 요약과 퀴즈를 만들어 주는 학습 서비스
+
+- **기간** : 2025.09 ~ (진행 중) · Re:Boot팀 2인
+- **링크** : [Backend](https://github.com/Tapple67/OnReLearn_back) · [Frontend](https://github.com/Tapple67/OnReLearn_front)
+- **기술** : Java 17 · Spring Boot · Spring Data JPA · MySQL · Spring Security(JWT) · OpenAI / Gemini API · SSE · React 19 · Vite
+- **핵심 기능**
+  - **AI 출력 근거 검증** : 모델이 쓴 문장의 인용문·숫자·부정 표현을 실제 PDF 텍스트와 대조해 통과한 내용만 저장<br>
+    [`ai/SourceEvidence.java`](https://github.com/Tapple67/OnReLearn_back/blob/main/on-re-learn/src/main/java/com/onrelearn/ai/SourceEvidence.java) `quoted()` `numbersAppear()` `negationKept()`
+  - **메모 반영 AI 요약 (SSE 스트리밍)** : 쪽 묶음 단위로 요약을 병렬 생성하고 실시간으로 전송<br>
+    [`summary/service/MaterialSummaryService.java`](https://github.com/Tapple67/OnReLearn_back/blob/main/on-re-learn/src/main/java/com/onrelearn/summary/service/MaterialSummaryService.java) `ensure()` ·
+    [`summary/ai/GroundedSummary.java`](https://github.com/Tapple67/OnReLearn_back/blob/main/on-re-learn/src/main/java/com/onrelearn/summary/ai/GroundedSummary.java) `verify()`
+  - **AI 퀴즈 생성·검증** : 객관식·OX·단답 문항을 만들고 원문 근거로 검수<br>
+    [`quiz/service/QuizGenerationService.java`](https://github.com/Tapple67/OnReLearn_back/blob/main/on-re-learn/src/main/java/com/onrelearn/quiz/service/QuizGenerationService.java) `generate()` ·
+    [`quiz/ai/GroundedQuiz.java`](https://github.com/Tapple67/OnReLearn_back/blob/main/on-re-learn/src/main/java/com/onrelearn/quiz/ai/GroundedQuiz.java) `verify()`
+  - **채점·오답 복습** : 문항 유형별 채점과 오답 기반 복습 퀴즈 생성<br>
+    [`quiz/service/QuizGrading.java`](https://github.com/Tapple67/OnReLearn_back/blob/main/on-re-learn/src/main/java/com/onrelearn/quiz/service/QuizGrading.java) `grade()` ·
+    [`quiz/service/QuizWrongReviewService.java`](https://github.com/Tapple67/OnReLearn_back/blob/main/on-re-learn/src/main/java/com/onrelearn/quiz/service/QuizWrongReviewService.java) `load()`
+  - **PDF 쪽별 텍스트 추출** : PDFBox로 업로드한 자료의 쪽별 텍스트를 추출<br>
+    [`material/service/PdfTextExtractor.java`](https://github.com/Tapple67/OnReLearn_back/blob/main/on-re-learn/src/main/java/com/onrelearn/material/service/PdfTextExtractor.java) `extract()`
+
+<br>
+
+### 🔨 이음옥션 (IEUM Auction)
+> 취약계층이 만든 상품을 협약 기관을 통해 온라인 경매로 판매하는 사회적 가치 플랫폼
+
+- **기간** : 2026.09.15 ~ 2026.10.16 · 4인 팀 (담당: 경매·입찰 로직, 입찰 큐, SSE)
+- **링크** : [social-auction-platform](https://github.com/kimdoodoo12/social-auction-platform)
+- **기술** : Java 17 · Spring Boot · Spring Data JPA · MySQL · Redis · SSE · React 19
+- **핵심 기능**
+  - **입찰 동시성 제어** : 경매 ID별 락과 작업 큐로 동시에 들어온 입찰을 순서대로 처리<br>
+    [`auction/queue/AuctionQueue.java`](https://github.com/kimdoodoo12/social-auction-platform/blob/main/backend/src/main/java/com/socialauction/backend/auction/queue/AuctionQueue.java) `submitBid()` `submitClose()`
+  - **첫 입찰 기준 경매 시작·입찰 처리** : 첫 입찰부터 카운트다운을 시작하고 최소 호가를 검증<br>
+    [`auction/user/service/UserAuctionService.java`](https://github.com/kimdoodoo12/social-auction-platform/blob/main/backend/src/main/java/com/socialauction/backend/auction/user/service/UserAuctionService.java) `placeBid()` `firstBid()`
+  - **실시간 현재가 갱신 (SSE)** : 입찰이 성공하면 같은 경매를 보는 모든 사용자에게 현재가를 전송<br>
+    [`global/sse/AuctionSseService.java`](https://github.com/kimdoodoo12/social-auction-platform/blob/main/backend/src/main/java/com/socialauction/backend/global/sse/AuctionSseService.java) `subscribe()` `broadcastPrice()`
+  - **경매 자동 종료·낙찰** : 종료 시각에 낙찰자를 확정하고 결제 레코드 생성, 서버 재시작 시 복구<br>
+    [`auction/scheduler/AuctionScheduler.java`](https://github.com/kimdoodoo12/social-auction-platform/blob/main/backend/src/main/java/com/socialauction/backend/auction/scheduler/AuctionScheduler.java) `scheduleEnd()` ·
+    [`auction/user/service/ClosingAuctionService.java`](https://github.com/kimdoodoo12/social-auction-platform/blob/main/backend/src/main/java/com/socialauction/backend/auction/user/service/ClosingAuctionService.java) `closeAuction()` ·
+    [`auction/scheduler/AuctionRecovery.java`](https://github.com/kimdoodoo12/social-auction-platform/blob/main/backend/src/main/java/com/socialauction/backend/auction/scheduler/AuctionRecovery.java) `recover()`
+
+<br>
+
+### 📝 PROOF
+> 이력서·포트폴리오·GitHub 자료를 채용공고 요건과 대조해 요건별 근거와 매칭률을 보여 주는 서비스
+
+- **기간** : 2026.11.24 ~ 2026.12.28 (진행 중) · 5인 팀 (담당: 공고 분석·매칭·추천)
+- **링크** : [Backend](https://github.com/Tapple67/PROOF_back) · [Frontend](https://github.com/Tapple67/PROOF_front)
+- **기술** : Java 17 · Spring Boot · Spring Data JPA · Spring Security(JWT) · MySQL · Python FastAPI(RAG) · SSE
+- **핵심 기능** (개발 중, 구현 후 파일 경로 추가 예정)
+  - **공고 요건 추출** : 공고 본문을 필수·우대 요건과 담당 업무로 나눠 저장
+  - **요건별 근거 판정** : 요건마다 관련 문단과 출처(파일·페이지, GitHub 경로)를 연결
+  - **매칭률 산정** : 근거가 확인된 요건 수 ÷ 평가 대상 요건 수 × 100
 
 <!-- 4. 공부 내용 -->
 ## 📚 공부 내용
