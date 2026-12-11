@@ -6,7 +6,7 @@
 <!-- 2. 사용 기술 -->
 ## 🛠 사용 기술
 
-| 분야 | 기술 |
+| 분야 | 기술 <img width="2000" height="0"> |
 | :---: | :--- |
 | **Backend** | <img src="https://img.shields.io/badge/Java-007396?style=flat-square&logo=openjdk&logoColor=white"/> <img src="https://img.shields.io/badge/Spring%20Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white"/> <img src="https://img.shields.io/badge/JPA-59666C?style=flat-square&logo=hibernate&logoColor=white"/> |
 | **Frontend** | <img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black"/> <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white"/> <img src="https://img.shields.io/badge/CSS-1572B6?style=flat-square&logo=css&logoColor=white"/> <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black"/> |
@@ -18,7 +18,7 @@
 <!-- 3. 프로젝트 -->
 ## 🚀 프로젝트
 
-| 프로젝트 | 소개 | 저장소 |
+| 프로젝트 | 소개 <img width="2000" height="0"> | 저장소 |
 | :---: | :--- | :--- |
 | **OnReLearn** | 한 줄 소개를 적어 주세요 | [Backend](https://github.com/Tapple67/OnReLearn_back) · [Frontend](https://github.com/Tapple67/OnReLearn_front) |
 | **이음옥션** | 사회적 가치 상품 경매 플랫폼 (Spring Boot · JPA · MySQL · Redis · SSE · React) | [social-auction-platform](https://github.com/kimdoodoo12/social-auction-platform) |
@@ -27,7 +27,7 @@
 <!-- 4. 공부 내용 -->
 ## 📚 공부 내용
 
-| 저장소 | 내용 |
+| 저장소 | 내용 <img width="2000" height="0"> |
 | :--- | :--- |
 | [2026B_python](https://github.com/Tapple67/2026B_python) | Python |
 | [2026_KDT](https://github.com/Tapple67/2026_KDT) | KDT 과정 (HTML) |
@@ -53,17 +53,10 @@
 <!-- 6. pinned -->
 ## 📌 Pinned
 
-| 저장소 | 주 언어 | 최근 커밋 |
+| 저장소 <img width="2000" height="0"> | 주 언어 | 최근 커밋 |
 | :--- | :---: | :---: |
 | [OnReLearn_back](https://github.com/Tapple67/OnReLearn_back) | <img src="https://img.shields.io/github/languages/top/Tapple67/OnReLearn_back?style=flat-square"/> | <img src="https://img.shields.io/github/last-commit/Tapple67/OnReLearn_back?style=flat-square"/> |
 | [OnReLearn_front](https://github.com/Tapple67/OnReLearn_front) | <img src="https://img.shields.io/github/languages/top/Tapple67/OnReLearn_front?style=flat-square"/> | <img src="https://img.shields.io/github/last-commit/Tapple67/OnReLearn_front?style=flat-square"/> |
 | [social-auction-platform](https://github.com/kimdoodoo12/social-auction-platform) | <img src="https://img.shields.io/github/languages/top/kimdoodoo12/social-auction-platform?style=flat-square"/> | <img src="https://img.shields.io/github/last-commit/kimdoodoo12/social-auction-platform?style=flat-square"/> |
 | [PROOF_back](https://github.com/Tapple67/PROOF_back) | <img src="https://img.shields.io/github/languages/top/Tapple67/PROOF_back?style=flat-square"/> | <img src="https://img.shields.io/github/last-commit/Tapple67/PROOF_back?style=flat-square"/> |
 | [PROOF_front](https://github.com/Tapple67/PROOF_front) | <img src="https://img.shields.io/github/languages/top/Tapple67/PROOF_front?style=flat-square"/> | <img src="https://img.shields.io/github/last-commit/Tapple67/PROOF_front?style=flat-square"/> |
-
-<!-- 7. 잔디 -->
-## 🌱 잔디
-
-<p align="center">
-  <img src="https://ghchart.rshah.org/Tapple67" alt="GitHub contribution chart" />
-</p>
