@@ -3,6 +3,11 @@
   <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=200&section=header&text=Tapple67&fontSize=60&fontAlignY=35&animation=fadeIn" alt="banner" />
 </p>
 
+<p align="center">
+  <img src="https://img.shields.io/badge/🔭%20Working%20on-PROOF-1a1b27?style=for-the-badge&labelColor=24283b" alt="Working on: PROOF"/>
+  <img src="https://img.shields.io/badge/🌱%20Learning-%EB%94%A5%EB%9F%AC%EB%8B%9D-1a1b27?style=for-the-badge&labelColor=24283b" alt="Learning: 딥러닝"/>
+</p>
+
 <!-- 2. 사용 기술 -->
 ## 🛠 사용 기술
 
