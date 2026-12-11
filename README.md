@@ -65,5 +65,5 @@
 ## 🌱 잔디
 
 <p align="center">
-  <img src="https://ghchart.rshah.org/40c463/Tapple67" alt="GitHub contribution chart" />
+  <img src="https://ghchart.rshah.org/Tapple67" alt="GitHub contribution chart" />
 </p>
